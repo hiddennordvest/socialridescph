@@ -78,7 +78,10 @@ async function getClubEvents(clubId, accessToken) {
     return [];
   }
 
-  const events = await res.json();
+  // Strava event IDs are longer than JavaScript numbers can hold exactly, so res.json()
+  // would round them (and break the event links). Read them as strings instead.
+  const text = await res.text();
+  const events = JSON.parse(text.replace(/"id"\s*:\s*(\d{16,})/g, '"id":"$1"'));
   return Array.isArray(events) ? events : [];
 }
 
