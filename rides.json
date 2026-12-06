@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T14:43:10.231Z",
+  "generated_at": "2026-12-06T15:02:59.279Z",
   "total_rides": 5,
   "rides": [
     {
-      "id": 3551881504767646700,
+      "id": "3551881504767646486",
       "title": "DIRTY TUESDAY | WINTERIZED | GRAVEL BEERS N BURGERS 🍔",
       "source": "strava",
       "club": {
@@ -12,7 +12,7 @@
         "strava_url": "https://www.strava.com/clubs/299419",
         "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
       },
-      "event_url": "https://www.strava.com/clubs/299419/group_events/3551881504767646700",
+      "event_url": "https://www.strava.com/clubs/299419/group_events/3551881504767646486",
       "date": "2026-12-08T16:20:00Z",
       "upcoming_dates": [
         "2026-12-08T16:20:00Z"
@@ -24,10 +24,10 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T14:43:08.189Z"
+      "fetched_at": "2026-12-06T15:02:56.992Z"
     },
     {
-      "id": 3539613887083487700,
+      "id": "3539613887083487620",
       "title": "Gravel Training Ride",
       "source": "strava",
       "club": {
@@ -36,7 +36,7 @@
         "strava_url": "https://www.strava.com/clubs/1048788",
         "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
       },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3539613887083487700",
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3539613887083487620",
       "date": "2026-12-09T16:00:00Z",
       "upcoming_dates": [
         "2026-12-09T16:00:00Z"
@@ -48,10 +48,10 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T14:42:59.668Z"
+      "fetched_at": "2026-12-06T15:02:48.515Z"
     },
     {
-      "id": 3544220171928901600,
+      "id": "3544220171928901740",
       "title": "Maglebjerg GP (New Start Time)",
       "source": "strava",
       "club": {
@@ -60,7 +60,7 @@
         "strava_url": "https://www.strava.com/clubs/299419",
         "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
       },
-      "event_url": "https://www.strava.com/clubs/299419/group_events/3544220171928901600",
+      "event_url": "https://www.strava.com/clubs/299419/group_events/3544220171928901740",
       "date": "2026-12-09T16:00:00Z",
       "upcoming_dates": [
         "2026-12-09T16:00:00Z"
@@ -72,10 +72,10 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T14:43:08.189Z"
+      "fetched_at": "2026-12-06T15:02:56.992Z"
     },
     {
-      "id": 3558544485148363000,
+      "id": "3558544485148362614",
       "title": "X-MAS Ride and Lunch (Members Only) 🎄",
       "source": "strava",
       "club": {
@@ -84,7 +84,7 @@
         "strava_url": "https://www.strava.com/clubs/299419",
         "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
       },
-      "event_url": "https://www.strava.com/clubs/299419/group_events/3558544485148363000",
+      "event_url": "https://www.strava.com/clubs/299419/group_events/3558544485148362614",
       "date": "2026-12-12T08:30:00Z",
       "upcoming_dates": [
         "2026-12-12T08:30:00Z"
@@ -96,10 +96,10 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T14:43:08.189Z"
+      "fetched_at": "2026-12-06T15:02:56.992Z"
     },
     {
-      "id": 3563131311204050000,
+      "id": "3563131311204049924",
       "title": "DAWN TO DUSK",
       "source": "strava",
       "club": {
@@ -108,7 +108,7 @@
         "strava_url": "https://www.strava.com/clubs/1048788",
         "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
       },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3563131311204050000",
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3563131311204049924",
       "date": "2026-12-20T07:30:00Z",
       "upcoming_dates": [
         "2026-12-20T07:30:00Z"
@@ -120,7 +120,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T14:42:59.669Z"
+      "fetched_at": "2026-12-06T15:02:48.516Z"
     }
   ]
 }
