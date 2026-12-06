@@ -82,6 +82,22 @@ async function getClubEvents(clubId, accessToken) {
   return Array.isArray(events) ? events : [];
 }
 
+// The club's Strava profile picture (logo), or null if Strava doesn't return one.
+async function getClubLogo(clubId, accessToken) {
+  try {
+    const res = await fetch(`https://www.strava.com/api/v3/clubs/${clubId}`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+    });
+    if (!res.ok) return null;
+    const club = await res.json();
+    const logo = club.profile || club.profile_medium;
+    // Strava uses relative placeholder paths ("avatar/club/large.png") for clubs without a picture.
+    return typeof logo === "string" && logo.startsWith("https://") ? logo : null;
+  } catch {
+    return null;
+  }
+}
+
 function formatEvent(event, club) {
   // Build location from address fields Strava returns
   const addr = event.address ?? {};
@@ -101,6 +117,7 @@ function formatEvent(event, club) {
       id: club.id,
       name: club.name,
       strava_url: `https://www.strava.com/clubs/${club.id}`,
+      ...(club.logo ? { logo: club.logo } : {}),
     },
     event_url: `https://www.strava.com/clubs/${club.id}/group_events/${event.id}`,
     date: event.upcoming_occurrences?.[0] ?? event.start_date,
@@ -162,6 +179,7 @@ async function main() {
     console.log(`Fetching events from: ${club.name} (${club.id})`);
     const events = await getClubEvents(club.id, accessToken);
     console.log(`  → ${events.length} event(s) found`);
+    if (events.length > 0) club.logo = await getClubLogo(club.id, accessToken);
 
     for (const event of events) {
       if (isUpcoming(event) && (!club.localOnly || isCopenhagen(event))) allRides.push(formatEvent(event, club));
