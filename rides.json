@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:06:59.798Z",
+  "generated_at": "2026-12-06T11:18:26.668Z",
   "total_rides": 5,
   "rides": [
     {
@@ -23,7 +23,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T09:06:57.928Z"
+      "fetched_at": "2026-12-06T11:18:25.070Z"
     },
     {
       "id": 3539613887083487700,
@@ -46,7 +46,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T09:06:48.644Z"
+      "fetched_at": "2026-12-06T11:18:16.633Z"
     },
     {
       "id": 3544220171928901600,
@@ -69,7 +69,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T09:06:57.928Z"
+      "fetched_at": "2026-12-06T11:18:25.070Z"
     },
     {
       "id": 3558544485148363000,
@@ -92,7 +92,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T09:06:57.928Z"
+      "fetched_at": "2026-12-06T11:18:25.070Z"
     },
     {
       "id": 3563131311204050000,
@@ -115,7 +115,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T09:06:48.644Z"
+      "fetched_at": "2026-12-06T11:18:16.633Z"
     }
   ]
 }
