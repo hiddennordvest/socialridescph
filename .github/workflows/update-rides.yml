@@ -16,7 +16,13 @@ jobs:
           node-version: '20'
 
       - name: Fetch rides from Strava
+        # If Strava fails (e.g. keys missing or expired), still run the other sources.
+        continue-on-error: true
         run: node fetch-rides.js
+        env:
+          STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
+          STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
+          STRAVA_REFRESH_TOKEN: ${{ secrets.STRAVA_REFRESH_TOKEN }}
 
       - name: Scrape rides from rundedrehen.de
         run: node scrape-rundedrehen.js

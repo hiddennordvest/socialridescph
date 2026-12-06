@@ -6,9 +6,19 @@ const fs = require("fs");
 
 // ─── CONFIG ────────────────────────────────────────────────────────────────────
 
-const CLIENT_ID = "223804";
-const CLIENT_SECRET = "2884930235db46d566f915efa3651dfa048977b6";
-const REFRESH_TOKEN = "e5e20ca445a62cc19c051ffbb022918ee1351d88";
+// Strava keys come from environment variables, never from this file.
+// On GitHub they are stored as repository secrets (Settings → Secrets and variables → Actions):
+//   STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN
+const CLIENT_ID = process.env.STRAVA_CLIENT_ID;
+const CLIENT_SECRET = process.env.STRAVA_CLIENT_SECRET;
+const REFRESH_TOKEN = process.env.STRAVA_REFRESH_TOKEN;
+
+if (!CLIENT_ID || !CLIENT_SECRET || !REFRESH_TOKEN) {
+  console.error(
+    "Missing Strava keys. Set STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET and STRAVA_REFRESH_TOKEN."
+  );
+  process.exit(1);
+}
 
 // Copenhagen Strava clubs to pull events from.
 // Add or remove club IDs here. Format: { id, name }
