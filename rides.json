@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T15:02:59.279Z",
-  "total_rides": 5,
+  "generated_at": "2026-12-07T12:32:53.571Z",
+  "total_rides": 7,
   "rides": [
     {
       "id": "3551881504767646486",
@@ -24,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T15:02:56.992Z"
+      "fetched_at": "2026-12-07T12:32:51.682Z"
     },
     {
       "id": "3539613887083487620",
@@ -48,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T15:02:48.515Z"
+      "fetched_at": "2026-12-07T12:32:41.673Z"
     },
     {
       "id": "3544220171928901740",
@@ -72,7 +72,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T15:02:56.992Z"
+      "fetched_at": "2026-12-07T12:32:51.682Z"
     },
     {
       "id": "3558544485148362614",
@@ -90,13 +90,61 @@
         "2026-12-12T08:30:00Z"
       ],
       "location": null,
-      "description": "X-MAS Gravel and Lunch | Members Only\n\nWe will head out on one of our founders favourite gravel rides in the woods of Northern Sealand to enjoy Christmas vibes together with our beloved members of CCC. This one is a social ride with a few segments where we ride for the “Almond Present” at the club, men and women. \n\nWhen we get back we enjoy X-mas Pork Sanwiches / Vegan option for the veggies, cold drinks and x-mas music together with our fellow members. (Remember to order your ticket via our Facebook members side, thx 🙏🏻) \n\nLooking forward to ride with you. \n\nTeam CCC ",
+      "description": "X-MAS Gravel and Lunch | Members Only\n\nWe will head out on one of our founders favourite gravel rides in the woods of Northern Sealand to enjoy Christmas vibes together with our beloved members of CCC. This one is a social ride with a few segments where we ride for the “Almond Present” at the club, men and women. \n\nWhen we get back we enjoy X-mas Pork Sanwiches / Vegan option for the veggies, cold drinks and x-mas music together with our fellow members. (Remember to order your ticket via our Facebook members side, thx 🙏🏻) \n\nMeet-up 09.30\nDeparture 09:45\n\nLooking forward to ride with you. \n\nTeam CCC ",
       "activity_type": "Ride",
       "route_id": 3511373332460627000,
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T15:02:56.992Z"
+      "fetched_at": "2026-12-07T12:32:51.682Z"
+    },
+    {
+      "id": "3466012401428104060",
+      "title": "Gravel Ride",
+      "source": "strava",
+      "club": {
+        "id": 1048788,
+        "name": "Pas Normal Studios Copenhagen",
+        "strava_url": "https://www.strava.com/clubs/1048788",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3466012401428104060",
+      "date": "2026-12-19T08:15:00Z",
+      "upcoming_dates": [
+        "2026-12-19T08:15:00Z"
+      ],
+      "location": null,
+      "description": "Join us for our Gravel Ride — a longer endurance ride, with a high tempo. Depending on numbers of participents we will split up in two groups. Riders will ride together as one group along the route. Always download the route to your headunit. Target average speed: 25-27 km/h. Participants should be comfortable riding in a group and familiar with standard hand and verbal signals. We usually finish at the shop for a drink or something to eat. \n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 80 km +/-\nPace: 25-27 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n",
+      "activity_type": "Ride",
+      "route_id": 3563931817322061300,
+      "women_only": false,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-07T12:32:41.673Z"
+    },
+    {
+      "id": "3541876227031617216",
+      "title": "Women's Gravel Ride",
+      "source": "strava",
+      "club": {
+        "id": 1048788,
+        "name": "Pas Normal Studios Copenhagen",
+        "strava_url": "https://www.strava.com/clubs/1048788",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3541876227031617216",
+      "date": "2026-12-19T08:15:00Z",
+      "upcoming_dates": [
+        "2026-12-19T08:15:00Z"
+      ],
+      "location": null,
+      "description": "Join us for our Women's Gravel Ride. This is a social endurance ride. We will ride together as one group all the way along the route. We will aim for an average speed of 23 - 25 km/t, and expect all participants to be able to follow this speed. We expect people are used to riding in a group and are familiar with the signs being used in a group. Usually we finish the ride at the shop for a drink or something to eat. \n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 60 km +/-\nPace: 23-25 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n#Womensride #GravelRide\n",
+      "activity_type": "Ride",
+      "route_id": 3549719837706019000,
+      "women_only": true,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-07T12:32:41.673Z"
     },
     {
       "id": "3563131311204049924",
@@ -120,7 +168,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-06T15:02:48.516Z"
+      "fetched_at": "2026-12-07T12:32:41.673Z"
     }
   ]
 }
