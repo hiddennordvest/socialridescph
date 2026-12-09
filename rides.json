@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-08T13:53:19.771Z",
-  "total_rides": 7,
+  "generated_at": "2026-12-09T15:52:13.930Z",
+  "total_rides": 6,
   "rides": [
-    {
-      "id": "3551881504767646486",
-      "title": "DIRTY TUESDAY | WINTERIZED | GRAVEL BEERS N BURGERS 🍔",
-      "source": "strava",
-      "club": {
-        "id": 299419,
-        "name": "Copenhagen CC",
-        "strava_url": "https://www.strava.com/clubs/299419",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/299419/group_events/3551881504767646486",
-      "date": "2026-12-08T16:20:00Z",
-      "upcoming_dates": [
-        "2026-12-08T16:20:00Z"
-      ],
-      "location": null,
-      "description": "Hey all,\n\nJoin our Dirty Tuesday gravel ride in and around Amager. During the dark season we ride the same route on wide roads until March, when daylight allows us back on single tracks. \n\nExpect 3 x 6 min vo2 max sprints (@ 12km, 25km, 36km) to test the shape, nothing technical, just for fun! \n\nDuring the winter season we now introduce separate tempo groups if more than 20 riders sign up. See below.\n\nDetails:\nMeet up 17:20 - Departure 17:30\nMeeting point Bootleggers Njalsgade 19D\nTempo 25 avg\nDistance 50km +/-\nWe ride tubeless! 2 flats on the house.\nRemember lights, plugs, Co2 & energy.\nWith 14+ attendees we split in groups.\n\nCancellation protocol:\nLess than 5 attendees, heavy rain, black ice\n\nLooking forward to riding some dirt with you and wrap it up with a beer & burger at our favourite hangout spot - Bootleggers/Fatty’s\n\nTeam Dirty Tuesday",
-      "activity_type": "Ride",
-      "route_id": 3418975599929295000,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-08T13:53:18.009Z"
-    },
     {
       "id": "3539613887083487620",
       "title": "Gravel Training Ride",
@@ -48,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:08.710Z"
+      "fetched_at": "2026-12-09T15:52:03.759Z"
     },
     {
       "id": "3544220171928901740",
@@ -72,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:18.009Z"
+      "fetched_at": "2026-12-09T15:52:12.042Z"
     },
     {
       "id": "3558544485148362614",
@@ -96,7 +72,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:18.009Z"
+      "fetched_at": "2026-12-09T15:52:12.042Z"
     },
     {
       "id": "3466012401428104060",
@@ -120,7 +96,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:08.710Z"
+      "fetched_at": "2026-12-09T15:52:03.759Z"
     },
     {
       "id": "3541876227031617216",
@@ -144,7 +120,7 @@
       "women_only": true,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:08.710Z"
+      "fetched_at": "2026-12-09T15:52:03.759Z"
     },
     {
       "id": "3563131311204049924",
@@ -168,7 +144,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-08T13:53:08.710Z"
+      "fetched_at": "2026-12-09T15:52:03.759Z"
     }
   ]
 }
