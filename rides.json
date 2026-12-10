@@ -1,55 +1,7 @@
 {
-  "generated_at": "2026-12-09T15:52:13.930Z",
-  "total_rides": 6,
+  "generated_at": "2026-12-10T17:36:50.506Z",
+  "total_rides": 4,
   "rides": [
-    {
-      "id": "3539613887083487620",
-      "title": "Gravel Training Ride",
-      "source": "strava",
-      "club": {
-        "id": 1048788,
-        "name": "Pas Normal Studios Copenhagen",
-        "strava_url": "https://www.strava.com/clubs/1048788",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3539613887083487620",
-      "date": "2026-12-09T16:00:00Z",
-      "upcoming_dates": [
-        "2026-12-09T16:00:00Z"
-      ],
-      "location": null,
-      "description": "REMEMBER LIGHTS 🔦\nThis is a fun ride, and a good way to increase your fitness, and push your limit with other dedicated cyclists. We will ride as one group during the transport. If you have a puncture or a mechanical issue, it is your own responsibility to rejoin the group on the route. We expect you have experience with riding in a group, and can handle your bike safely.\n \nTraining concept: \n4 x big loop, 4 x small rest loop \nWhen arriving to the loop we do a recon loop together in a pace that everyone can follow. After that you do the big loop x 3 and in between you do the small loop to spin the legs. After this we regroup and roll back together.  \n \nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting: 17.00\nStart: 17.15\nDistance: 50-60 km\nPace: 24-26 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. Please download the route before the ride. If you have any questions do not hesitate to contactus via copenhagen@pasnormalstudios.com\n#Gravelride\n",
-      "activity_type": "Ride",
-      "route_id": 3544622341028512300,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-09T15:52:03.759Z"
-    },
-    {
-      "id": "3544220171928901740",
-      "title": "Maglebjerg GP (New Start Time)",
-      "source": "strava",
-      "club": {
-        "id": 299419,
-        "name": "Copenhagen CC",
-        "strava_url": "https://www.strava.com/clubs/299419",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/299419/group_events/3544220171928901740",
-      "date": "2026-12-09T16:00:00Z",
-      "upcoming_dates": [
-        "2026-12-09T16:00:00Z"
-      ],
-      "location": null,
-      "description": "The OG of dirt race training - Maglebjerg - born out of our passion for racing Off-Road. Fast 🏁\n\nBusiness as usual. \n\nMeet-up 16:45\nDeparture 17:00\n\nWe ride all together to the crime scene in a moderate pace and we do 1 master round and  2 race rounds.  \n\nBack in Dyrehaven we go for the last interval of honour at good ol Chausseen 🏆\n\nBe welcomed \n\nTeam CCC",
-      "activity_type": "Ride",
-      "route_id": 3521910997921874000,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-09T15:52:12.042Z"
-    },
     {
       "id": "3558544485148362614",
       "title": "X-MAS Ride and Lunch (Members Only) 🎄",
@@ -72,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-09T15:52:12.042Z"
+      "fetched_at": "2026-12-10T17:36:48.818Z"
     },
     {
       "id": "3466012401428104060",
@@ -96,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-09T15:52:03.759Z"
+      "fetched_at": "2026-12-10T17:36:41.713Z"
     },
     {
       "id": "3541876227031617216",
@@ -120,7 +72,7 @@
       "women_only": true,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-09T15:52:03.759Z"
+      "fetched_at": "2026-12-10T17:36:41.713Z"
     },
     {
       "id": "3563131311204049924",
@@ -144,7 +96,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-09T15:52:03.759Z"
+      "fetched_at": "2026-12-10T17:36:41.713Z"
     }
   ]
 }
