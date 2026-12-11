@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:36:50.506Z",
-  "total_rides": 4,
+  "generated_at": "2026-12-11T18:56:59.618Z",
+  "total_rides": 5,
   "rides": [
     {
       "id": "3558544485148362614",
@@ -24,7 +24,31 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-10T17:36:48.818Z"
+      "fetched_at": "2026-12-11T18:56:58.018Z"
+    },
+    {
+      "id": "3539613887083487620",
+      "title": "Gravel Training Ride",
+      "source": "strava",
+      "club": {
+        "id": 1048788,
+        "name": "Pas Normal Studios Copenhagen",
+        "strava_url": "https://www.strava.com/clubs/1048788",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3539613887083487620",
+      "date": "2026-12-16T16:00:00Z",
+      "upcoming_dates": [
+        "2026-12-16T16:00:00Z"
+      ],
+      "location": null,
+      "description": "REMEMBER LIGHTS 🔦\nThis is a fun ride, and a good way to increase your fitness, and push your limit with other dedicated cyclists. We will ride as one group during the transport. If you have a puncture or a mechanical issue, it is your own responsibility to rejoin the group on the route. We expect you have experience with riding in a group, and can handle your bike safely.\n \nTraining concept: \n4 x big loop, 4 x small rest loop \nWhen arriving to the loop we do a recon loop together in a pace that everyone can follow. After that you do the big loop x 3 and in between you do the small loop to spin the legs. After this we regroup and roll back together.  \n \nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting: 17.00\nStart: 17.15\nDistance: 50-60 km\nPace: 24-26 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. Please download the route before the ride. If you have any questions do not hesitate to contactus via copenhagen@pasnormalstudios.com\n#Gravelride\n",
+      "activity_type": "Ride",
+      "route_id": 3544622341028512300,
+      "women_only": false,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-11T18:56:50.409Z"
     },
     {
       "id": "3466012401428104060",
@@ -48,7 +72,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-10T17:36:41.713Z"
+      "fetched_at": "2026-12-11T18:56:50.409Z"
     },
     {
       "id": "3541876227031617216",
@@ -72,7 +96,7 @@
       "women_only": true,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-10T17:36:41.713Z"
+      "fetched_at": "2026-12-11T18:56:50.409Z"
     },
     {
       "id": "3563131311204049924",
@@ -92,11 +116,11 @@
       "location": null,
       "description": "SAVE THE DATE, ROUTE AN MORE INFORMATION TBA. \n\nJoin us and our friends from Dirty series for the most epic ride of the year. We will mark the shortest day of the ride with a ride from dusk to dawn. \nConcept is simpel: RIDE ALL DAY. \n\nWe will have support from the can all day, that will start with us at mosen and end in the store as well with us. We will make sure to have snacks and drinks to keep you going. \n\nWe will split into two group pending on speed. It is mandatory to download the route to your headunit. We expect EVERYONE to meet-up with a mantained and functioning bike. Bring everything yourself for fixing a puncture including plugs, co2, electric pump ex. We will ride together as a group all the way and we expect all participants to have the fitness level to keep up with the target average speed and taking part in pulling and leading of the group. \nGroup 1: 26-28 km/t \nGroup 2: 24-26 km/t \n\nMeet-up: 08.30 AM, Mosesvinget 1 \nEnd: 03.30 PM, Pas Normal Studios Nordhavn\n\nWe will serve pasta and hot chocolate in the store for everyone finishing the ride <3 \n\nLooking forward to seeing you for an epic day! ",
       "activity_type": "Ride",
-      "route_id": null,
+      "route_id": 3562797099507655700,
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-10T17:36:41.713Z"
+      "fetched_at": "2026-12-11T18:56:50.409Z"
     }
   ]
 }
