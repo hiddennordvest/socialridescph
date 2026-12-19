@@ -1,55 +1,7 @@
 {
-  "generated_at": "2026-12-18T09:04:18.552Z",
-  "total_rides": 4,
+  "generated_at": "2026-12-19T08:51:52.832Z",
+  "total_rides": 3,
   "rides": [
-    {
-      "id": "3541876227031617216",
-      "title": "Women's Gravel Ride",
-      "source": "strava",
-      "club": {
-        "id": 1048788,
-        "name": "Pas Normal Studios Copenhagen",
-        "strava_url": "https://www.strava.com/clubs/1048788",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3541876227031617216",
-      "date": "2026-12-19T08:15:00Z",
-      "upcoming_dates": [
-        "2026-12-19T08:15:00Z"
-      ],
-      "location": null,
-      "description": "Join us for our Women's Gravel Ride. This is a social endurance ride. We will ride together as one group all the way along the route. We will aim for an average speed of 23 - 25 km/t, and expect all participants to be able to follow this speed. We expect people are used to riding in a group and are familiar with the signs being used in a group. Usually we finish the ride at the shop for a drink or something to eat. \n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 60 km +/-\nPace: 23-25 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n#Womensride #GravelRide\n",
-      "activity_type": "Ride",
-      "route_id": 3549719837706019000,
-      "women_only": true,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-18T09:04:07.591Z"
-    },
-    {
-      "id": "3466012401428104060",
-      "title": "Gravel Ride",
-      "source": "strava",
-      "club": {
-        "id": 1048788,
-        "name": "Pas Normal Studios Copenhagen",
-        "strava_url": "https://www.strava.com/clubs/1048788",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3466012401428104060",
-      "date": "2026-12-19T08:15:00Z",
-      "upcoming_dates": [
-        "2026-12-19T08:15:00Z"
-      ],
-      "location": null,
-      "description": "Join us for our Gravel Ride — a longer endurance ride, with a high tempo. Depending on numbers of participents we will split up in two groups. Riders will ride together as one group along the route. Always download the route to your headunit. Target average speed: 25-27 km/h. Participants should be comfortable riding in a group and familiar with standard hand and verbal signals. We usually finish at the shop for a drink or something to eat. \n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 80 km +/-\nPace: 25-27 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n",
-      "activity_type": "Ride",
-      "route_id": 3563931817322061300,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-18T09:04:07.591Z"
-    },
     {
       "id": "3563131311204049924",
       "title": "DAWN TO DUSK",
@@ -66,13 +18,13 @@
         "2026-12-20T07:30:00Z"
       ],
       "location": null,
-      "description": "SAVE THE DATE, ROUTE AN MORE INFORMATION TBA. \n\nJoin us and our friends from Dirty series for the most epic ride of the year. We will mark the shortest day of the ride with a ride from dusk to dawn. \nConcept is simpel: RIDE ALL DAY. \n\nWe will have support from the can all day, that will start with us at mosen and end in the store as well with us. We will make sure to have snacks and drinks to keep you going. \n\nWe will split into two group pending on speed. It is mandatory to download the route to your headunit. We expect EVERYONE to meet-up with a mantained and functioning bike. Bring everything yourself for fixing a puncture including plugs, co2, electric pump ex. We will ride together as a group all the way and we expect all participants to have the fitness level to keep up with the target average speed and taking part in pulling and leading of the group. \nGroup 1: 26-28 km/t \nGroup 2: 24-26 km/t \n\nMeet-up: 08.30 AM, Mosesvinget 1 \nEnd: 03.30 PM, Pas Normal Studios Nordhavn\n\nWe will serve pasta and hot chocolate in the store for everyone finishing the ride <3 \n\nLooking forward to seeing you for an epic day! ",
+      "description": "Join us and our friends from Dirty series for the most epic ride of the year. We will mark the shortest day of the ride with a ride from dusk to dawn. \nConcept is simpel: RIDE ALL DAY. \n\nWe will have support from the can all day, that will start with us at mosen and end in the store as well with us. We will make sure to have snacks and drinks to keep you going. \n\nMeet-up: 08.30 AM, Mosesvinget 1 \nEnd: 03.30 PM, Pas Normal Studios Nordhavn\n\nWe will split into different groups pending on speed. It is mandatory to download the route to your headunit. We expect EVERYONE to meet-up with a mantained and functioning bike. Bring everything yourself for fixing a puncture including plugs, co2, electric pump ex. We will ride together as a group all the way and we expect all participants to have the fitness level to keep up with the target average speed and taking part in pulling and leading of the group. \n\nFast speed group: 28 km/t\nMedium speed group: 26 km/t \nLower speed group: 24 km/t \n\nOn the way we will do a \"dirty segment\" https://www.strava.com/segments/42651668 from km 69 to 73. On this section you will have the change to test your limit and go ALL OUT! Save the segment, so it will show on your headunit.  \n\nThere will be several options for stops on the way: \nAt kilometer 54 Van stop\nAt kilometer 73 Van stop \nAt Fredensborg it is possible to fill-up at the gas station  \nAt kilometer 122 Van stop \nWe will serve pasta and hot chocolate in the store for everyone finishing the ride <3 \n\nLooking forward to seeing you for an epic day! ",
       "activity_type": "Ride",
       "route_id": 3562797099507655700,
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-18T09:04:07.591Z"
+      "fetched_at": "2026-12-19T08:51:39.999Z"
     },
     {
       "id": "3551881504767646486",
@@ -96,7 +48,31 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-18T09:04:16.627Z"
+      "fetched_at": "2026-12-19T08:51:51.159Z"
+    },
+    {
+      "id": "3554982206965183990",
+      "title": "CCC DIRTY HALLAND 2027",
+      "source": "strava",
+      "club": {
+        "id": 299419,
+        "name": "Copenhagen CC",
+        "strava_url": "https://www.strava.com/clubs/299419",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/299419/group_events/3554982206965183990",
+      "date": "2027-03-19T08:00:00Z",
+      "upcoming_dates": [
+        "2027-03-19T08:00:00Z"
+      ],
+      "location": null,
+      "description": "Hey all,\n\nFor this members only event we’ll repeat the weekend from March 2026 - with the exception of much better weather on race day!!!\n\nMore info follows, but the general idea is to ride to Halmstad on Friday, pasta party Friday night, race Dirty Halland Saturday and take train or ride back home Sunday.\n\nTeam CCC",
+      "activity_type": "Ride",
+      "route_id": null,
+      "women_only": false,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-19T08:51:51.159Z"
     }
   ]
 }
