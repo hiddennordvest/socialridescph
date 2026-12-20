@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:51:52.832Z",
-  "total_rides": 3,
+  "generated_at": "2026-12-20T08:57:05.420Z",
+  "total_rides": 2,
   "rides": [
-    {
-      "id": "3563131311204049924",
-      "title": "DAWN TO DUSK",
-      "source": "strava",
-      "club": {
-        "id": 1048788,
-        "name": "Pas Normal Studios Copenhagen",
-        "strava_url": "https://www.strava.com/clubs/1048788",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3563131311204049924",
-      "date": "2026-12-20T07:30:00Z",
-      "upcoming_dates": [
-        "2026-12-20T07:30:00Z"
-      ],
-      "location": null,
-      "description": "Join us and our friends from Dirty series for the most epic ride of the year. We will mark the shortest day of the ride with a ride from dusk to dawn. \nConcept is simpel: RIDE ALL DAY. \n\nWe will have support from the can all day, that will start with us at mosen and end in the store as well with us. We will make sure to have snacks and drinks to keep you going. \n\nMeet-up: 08.30 AM, Mosesvinget 1 \nEnd: 03.30 PM, Pas Normal Studios Nordhavn\n\nWe will split into different groups pending on speed. It is mandatory to download the route to your headunit. We expect EVERYONE to meet-up with a mantained and functioning bike. Bring everything yourself for fixing a puncture including plugs, co2, electric pump ex. We will ride together as a group all the way and we expect all participants to have the fitness level to keep up with the target average speed and taking part in pulling and leading of the group. \n\nFast speed group: 28 km/t\nMedium speed group: 26 km/t \nLower speed group: 24 km/t \n\nOn the way we will do a \"dirty segment\" https://www.strava.com/segments/42651668 from km 69 to 73. On this section you will have the change to test your limit and go ALL OUT! Save the segment, so it will show on your headunit.  \n\nThere will be several options for stops on the way: \nAt kilometer 54 Van stop\nAt kilometer 73 Van stop \nAt Fredensborg it is possible to fill-up at the gas station  \nAt kilometer 122 Van stop \nWe will serve pasta and hot chocolate in the store for everyone finishing the ride <3 \n\nLooking forward to seeing you for an epic day! ",
-      "activity_type": "Ride",
-      "route_id": 3562797099507655700,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-19T08:51:39.999Z"
-    },
     {
       "id": "3551881504767646486",
       "title": "DIRTY TUESDAY | WINTERIZED | GRAVEL BEERS N BURGERS 🍔",
@@ -48,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-19T08:51:51.159Z"
+      "fetched_at": "2026-12-20T08:57:03.347Z"
     },
     {
       "id": "3554982206965183990",
@@ -72,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-19T08:51:51.159Z"
+      "fetched_at": "2026-12-20T08:57:03.347Z"
     }
   ]
 }
