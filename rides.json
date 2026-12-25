@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:45:50.067Z",
+  "generated_at": "2026-12-25T09:48:00.378Z",
   "total_rides": 17,
   "rides": [
     {
@@ -24,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:47.375Z"
+      "fetched_at": "2026-12-25T09:47:58.626Z"
     },
     {
       "id": "3570478917588510232",
@@ -48,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:47.375Z"
+      "fetched_at": "2026-12-25T09:47:58.626Z"
     },
     {
       "id": "3466012401428104060",
@@ -72,7 +72,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3541876227031617216",
@@ -96,7 +96,7 @@
       "women_only": true,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3539613887083487620",
@@ -120,7 +120,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570069196166390742",
@@ -144,7 +144,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570017441586971262",
@@ -168,7 +168,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570013724603545670",
@@ -192,7 +192,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570070128050737894",
@@ -216,7 +216,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570066672166352614",
@@ -240,7 +240,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570016121108907922",
@@ -264,7 +264,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.952Z"
     },
     {
       "id": "3570067967133197476",
@@ -288,7 +288,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.953Z"
     },
     {
       "id": "3570071347233828270",
@@ -312,7 +312,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.953Z"
     },
     {
       "id": "3570014754031127412",
@@ -336,7 +336,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.953Z"
     },
     {
       "id": "3570078164276657024",
@@ -360,7 +360,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.953Z"
     },
     {
       "id": "3570074658225796526",
@@ -384,7 +384,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:37.630Z"
+      "fetched_at": "2026-12-25T09:47:46.953Z"
     },
     {
       "id": "3554982206965183990",
@@ -408,7 +408,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-24T09:45:47.375Z"
+      "fetched_at": "2026-12-25T09:47:58.626Z"
     }
   ]
 }
