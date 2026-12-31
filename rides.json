@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:13:13.323Z",
-  "total_rides": 17,
+  "generated_at": "2026-12-31T10:04:36.443Z",
+  "total_rides": 18,
   "rides": [
     {
       "id": "3570478917588510232",
@@ -24,7 +24,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:11.650Z"
+      "fetched_at": "2026-12-31T10:04:34.598Z"
     },
     {
       "id": "3466012401428104060",
@@ -48,7 +48,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3541876227031617216",
@@ -72,7 +72,7 @@
       "women_only": true,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3551881504767646486",
@@ -96,7 +96,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:11.650Z"
+      "fetched_at": "2026-12-31T10:04:34.598Z"
     },
     {
       "id": "3539613887083487620",
@@ -120,7 +120,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570069196166390742",
@@ -144,7 +144,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570017441586971262",
@@ -168,7 +168,31 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
+    },
+    {
+      "id": "3573613395922901446",
+      "title": "DIRTY SATURDAYS",
+      "source": "strava",
+      "club": {
+        "id": 299419,
+        "name": "Copenhagen CC",
+        "strava_url": "https://www.strava.com/clubs/299419",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/299419/6782726/17/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/299419/group_events/3573613395922901446",
+      "date": "2027-01-09T08:30:00Z",
+      "upcoming_dates": [
+        "2027-01-09T08:30:00Z"
+      ],
+      "location": null,
+      "description": "First Saturday ride of the 2027 will be a Social Ride with “Ulle” back after a little “heartbreak” affair with the health authorities. \n\nZone 2 around a classic loope in northern Copenhagen and back home for Coffee and BMO’s at the clubhouse. \n\nDistance 60K \n24/25 avg/kph\nMeet-up 09:30 \nDepart 09:45 \n\nThis is a members only ride but if you like to join CCC everyone is welcome to ride with us for a test and trial and decide whether to join CCC afterwards. \n\nJoin CCC here \n\nhttps://copenhagencyclingclub.com/en/products/membership-copenhagen-cycling-club\n\nRemember all the essentials: come tubeless, bring your own plugs,  bring energy and good vibes. \n\n2 flats on the house rule in full effect = we wait for two flats, after this you’ll need to catch up if you are the unlucky one. No pressure \n\nSee you for a nice ride. \n\nTeam CCC\n",
+      "activity_type": "Ride",
+      "route_id": 3573578292822860000,
+      "women_only": false,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-31T10:04:34.598Z"
     },
     {
       "id": "3570013724603545670",
@@ -192,7 +216,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570070128050737894",
@@ -216,7 +240,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570066672166352614",
@@ -240,7 +264,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570016121108907922",
@@ -264,31 +288,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
-    },
-    {
-      "id": "3570067967133197476",
-      "title": "January Resolution Gravel Ride",
-      "source": "strava",
-      "club": {
-        "id": 1048788,
-        "name": "Pas Normal Studios Copenhagen",
-        "strava_url": "https://www.strava.com/clubs/1048788",
-        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
-      },
-      "event_url": "https://www.strava.com/clubs/1048788/group_events/3570067967133197476",
-      "date": "2027-01-23T08:15:00Z",
-      "upcoming_dates": [
-        "2027-01-23T08:15:00Z"
-      ],
-      "location": null,
-      "description": "The January Resolution Challenge is on. Concept is simple: RIDE 1000K IN JANUARY.\n\nA commitment to yourself and to the season ahead. Whether you're riding through the dark and cold of a Scandinavian winter, in the warmth of a Southern Hemisphere summer, or indoors on the trainer, completing it takes consistency all month long.\n\nWhat: Ride 1000 km between 1 and 31 January 2027.\nWhere: On Strava – sign up via the Pas Normal Studios challenge.\nPrize draw: Everyone who completes the challenge can enter the draw for Pas Normal Studios kits, a Zwift Ride Smart Trainer and five annual Zwift subscriptions.\nChallenge page: pasnormalstudios.com/pages/january-resolution-2027\n\nJoin us for our Gravel Ride — a longer endurance ride, with a high tempo. Depending on numbers of participents we will split up in two groups. Riders will ride together as one group along the route. Always download the route to your headunit. Target average speed: 26-28 km/h. Participants should be comfortable riding in a group and familiar with standard hand and verbal signals. We usually finish at the shop for a drink or something to eat.\n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 80 km +/-\nPace: 25-27 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n#GravelRide",
-      "activity_type": "Ride",
-      "route_id": 3284541938505335000,
-      "women_only": false,
-      "skill_levels": [],
-      "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570071347233828270",
@@ -312,7 +312,31 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
+    },
+    {
+      "id": "3570067967133197476",
+      "title": "January Resolution Gravel Ride",
+      "source": "strava",
+      "club": {
+        "id": 1048788,
+        "name": "Pas Normal Studios Copenhagen",
+        "strava_url": "https://www.strava.com/clubs/1048788",
+        "logo": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1048788/24946396/7/large.jpg"
+      },
+      "event_url": "https://www.strava.com/clubs/1048788/group_events/3570067967133197476",
+      "date": "2027-01-23T08:15:00Z",
+      "upcoming_dates": [
+        "2027-01-23T08:15:00Z"
+      ],
+      "location": null,
+      "description": "The January Resolution Challenge is on. Concept is simple: RIDE 1000K IN JANUARY.\n\nA commitment to yourself and to the season ahead. Whether you're riding through the dark and cold of a Scandinavian winter, in the warmth of a Southern Hemisphere summer, or indoors on the trainer, completing it takes consistency all month long.\n\nWhat: Ride 1000 km between 1 and 31 January 2027.\nWhere: On Strava – sign up via the Pas Normal Studios challenge.\nPrize draw: Everyone who completes the challenge can enter the draw for Pas Normal Studios kits, a Zwift Ride Smart Trainer and five annual Zwift subscriptions.\nChallenge page: pasnormalstudios.com/pages/january-resolution-2027\n\nJoin us for our Gravel Ride — a longer endurance ride, with a high tempo. Depending on numbers of participents we will split up in two groups. Riders will ride together as one group along the route. Always download the route to your headunit. Target average speed: 26-28 km/h. Participants should be comfortable riding in a group and familiar with standard hand and verbal signals. We usually finish at the shop for a drink or something to eat.\n\nIf you have any questions please reach out. Looking forward seeing you!\n\nMeeting Point: Århusgade 126, 2150 Nordhavn\nMeeting time: 09.15\nStart time: 09.30\nDistance: 80 km +/-\nPace: 25-27 km/h\nSurface: Gravel\n____________________\nBring a spare tube/plugs/tools, ride food and hydration. For everyone's safety, please obey all traffic lights and signs. If you have any questions do not hesitate to ask the rider leader at the event. And please download the route before the ride. Please \"attend\" if you intend to join the event.\n#GravelRide",
+      "activity_type": "Ride",
+      "route_id": 3284541938505335000,
+      "women_only": false,
+      "skill_levels": [],
+      "terrain": [],
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570014754031127412",
@@ -336,7 +360,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570078164276657024",
@@ -360,7 +384,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3570074658225796526",
@@ -384,7 +408,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:02.695Z"
+      "fetched_at": "2026-12-31T10:04:26.141Z"
     },
     {
       "id": "3554982206965183990",
@@ -408,7 +432,7 @@
       "women_only": false,
       "skill_levels": [],
       "terrain": [],
-      "fetched_at": "2026-12-30T10:13:11.650Z"
+      "fetched_at": "2026-12-31T10:04:34.598Z"
     }
   ]
 }
